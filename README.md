@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Santhosh Saraf 👋
+
+### Snowflake Data Architecture | Enterprise Data Platforms | AI & Data Engineering
 
 <!--
 **SanthoshSaraf/SanthoshSaraf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Data Architecture and Engineering professional with 16+ years of experience in enterprise data platforms, cloud data warehousing, data integration and governance.
+
+SnowPro Advanced: Architect certified.
+
+### Technical Expertise
+
+- **Data Platforms:** Snowflake, Snowpark, Snowflake Cortex AI
+- **Data Engineering:** DBT, Airflow, Python, SQL
+- **Data Modelling:** Data Vault 2.0, Dimensional Modelling
+- **Governance:** Atlan, Metadata Management, Data Quality, Data Lineage
+- **Analytics:** Power BI, Semantic Views, Cortex Analyst
+
+### Featured Projects
+
+- Snowflake Enterprise Data Architecture
+- Snowflake + DBT + Airflow Pipeline
+- Snowflake Semantic Views and Cortex Analyst
+- Snowpark Entity Resolution
+- Enterprise Data Governance Framework
+
+### Architecture Interests
+
+- Enterprise Data Architecture
+- AI-Ready Data Platforms
+- Semantic Layer Architecture
+- Data Products and Data Governance
+- Snowflake Performance and Cost Optimization
+
+### Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: [Add your GitHub profile URL]
 -->
