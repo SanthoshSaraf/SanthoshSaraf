@@ -35,6 +35,6 @@ SnowPro Advanced: Architect certified.
 
 ### Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: www.linkedin.com/in/santhoshdataspecialist
+- GitHub: https://github.com/SanthoshSaraf
 
