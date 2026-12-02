@@ -2,7 +2,6 @@
 
 ### Snowflake Data Architecture | Enterprise Data Platforms | AI & Data Engineering
 
-<!--
 **SanthoshSaraf/SanthoshSaraf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
@@ -38,4 +37,4 @@ SnowPro Advanced: Architect certified.
 
 - LinkedIn: [Add your LinkedIn URL]
 - GitHub: [Add your GitHub profile URL]
--->
+
